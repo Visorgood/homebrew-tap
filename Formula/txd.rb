@@ -10,28 +10,28 @@
 class Txd < Formula
   desc "Explore and diagnose Apache Iceberg tables in the terminal"
   homepage "https://github.com/Visorgood/txd"
-  version "0.4.0"
+  version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Visorgood/txd/releases/download/v0.4.0/txd-0.4.0-macos-arm64.zip"
-      sha256 "7f29746556998090cf6492964db0350682294bdf1784db1aeb768792a74494e2"
+      url "https://github.com/Visorgood/txd/releases/download/v0.5.0/txd-0.5.0-macos-arm64.zip"
+      sha256 "482d823940a51ce71d31fdcf5ff7a4ec48df107ee251e7a63b388ed47abe3b93"
     end
     on_intel do
-      url "https://github.com/Visorgood/txd/releases/download/v0.4.0/txd-0.4.0-macos-x64.zip"
-      sha256 "b540ac438ae6d0a80786da230cbed6dc0b7ddd7ae52002141dfde89afc086f28"
+      url "https://github.com/Visorgood/txd/releases/download/v0.5.0/txd-0.5.0-macos-x64.zip"
+      sha256 "628f2fa087f85d3407b25ce80ffd15f14209b6dd619433503ce6725bd4873707"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Visorgood/txd/releases/download/v0.4.0/txd-0.4.0-linux-arm64.zip"
-      sha256 "f8c8065a08f48030b9e7e9cf93a27061da909fbee52601317d6159547dfd68b7"
+      url "https://github.com/Visorgood/txd/releases/download/v0.5.0/txd-0.5.0-linux-arm64.zip"
+      sha256 "d65efddab8777298c7b55131d5c37a158a27611c3830e1a4c5a67c2d66d2ebd9"
     end
     on_intel do
-      url "https://github.com/Visorgood/txd/releases/download/v0.4.0/txd-0.4.0-linux-x64.zip"
-      sha256 "0aa13f844ec1698c36c20739ad6f431c52b52ab31864a4b4d5197d971533cd44"
+      url "https://github.com/Visorgood/txd/releases/download/v0.5.0/txd-0.5.0-linux-x64.zip"
+      sha256 "4d1212eec8228966d6ced32d6d342e4feefc1a4f084d026d0fff246aeaa90be4"
     end
   end
 
